@@ -45,7 +45,7 @@ services:
 
   mailhog:
     image: mailhog/mailhog
-    container_name: qualitycheck_mailhog
+    container_name: cocons_jess_mailhog
     ports:
       - "1025:1025"   # SMTP
       - "8025:8025"   # interface web
