@@ -1,3 +1,2 @@
-body {
-    background-color: skyblue;
-}
+@import './variables.css';
+@import './general.css';

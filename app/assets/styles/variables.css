@@ -1,0 +1,13 @@
+:root {
+  --cream: #FFF8F0;
+  --card: #FDF9F3;
+  --caramel: #D4A574;
+  --caramel-dark: #8B7355;
+  --brown: #6B5744;
+  --brown-dark: #4A3C2F;
+  --border: #E8DCC8;
+  --white: #FFFFFF;
+
+  --font-heading: 'Playfair Display', Georgia, serif;
+  --font-body: 'Inter', -apple-system, sans-serif;
+}
