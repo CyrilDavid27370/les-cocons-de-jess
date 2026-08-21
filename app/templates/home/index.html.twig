@@ -1,20 +1,118 @@
 {% extends 'base.html.twig' %}
 
-{% block title %}Hello HomeController!{% endblock %}
+{% block title %}Les Cocons de Jess - Chambres d'hôtes au cœur de la nature{% endblock %}
 
 {% block body %}
-<style>
-    .example-wrapper { margin: 1em auto; max-width: 800px; width: 95%; font: 18px/1.5 sans-serif; }
-    .example-wrapper code { background: #F5F5F5; padding: 2px 6px; }
-</style>
 
-<div class="example-wrapper">
-    <h1>Hello {{ controller_name }}! ✅</h1>
+<section class="hero">
+    <div class="hero-content">
+        <h1>Bienvenue aux Cocons de Jess</h1>
+        <p>Chambres d'hôtes au cœur de la nature</p>
+        <a href="#chambres" class="btn btn-primary">Voir les chambres</a>
+    </div>
+</section>
+<section class="chambres" id="chambres">
+    <div class="container">
+        <h2>Nos chambres</h2>
+        <div class="chambres-grid">
 
-    This friendly message is coming from:
-    <ul>
-        <li>Your controller at <code>/var/www/html/src/Controller/HomeController.php</code></li>
-        <li>Your template at <code>/var/www/html/templates/home/index.html.twig</code></li>
-    </ul>
-</div>
+            <article class="chambre-card">
+                <div class="chambre-img"></div>
+                <div class="chambre-info">
+                    <h3>La Suite du Verger</h3>
+                    <p class="chambre-price">95 € / nuit</p>
+                    <a href="#" class="btn btn-outline">Détails</a>
+                </div>
+            </article>
+
+            <article class="chambre-card">
+                <div class="chambre-img"></div>
+                <div class="chambre-info">
+                    <h3>Le Cocon des Bois</h3>
+                    <p class="chambre-price">85 € / nuit</p>
+                    <a href="#" class="btn btn-outline">Détails</a>
+                </div>
+            </article>
+
+            <article class="chambre-card">
+                <div class="chambre-img"></div>
+                <div class="chambre-info">
+                    <h3>La Chambre du Jardin</h3>
+                    <p class="chambre-price">80 € / nuit</p>
+                    <a href="#" class="btn btn-outline">Détails</a>
+                </div>
+            </article>
+
+        </div>
+    </div>
+</section>
+<section class="atouts">
+    <div class="container">
+        <h2>Pourquoi nous choisir</h2>
+        <div class="atouts-grid">
+
+            <div class="atout">
+                <div class="atout-icon">1</div>
+                <p>Calme absolu</p>
+            </div>
+
+            <div class="atout">
+                <div class="atout-icon">2</div>
+                <p>Petit-déjeuner maison</p>
+            </div>
+
+            <div class="atout">
+                <div class="atout-icon">3</div>
+                <p>Accès facile</p>
+            </div>
+
+            <div class="atout">
+                <div class="atout-icon">4</div>
+                <p>Animaux bienvenus</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+<section class="apropos" id="apropos">
+    <div class="container apropos-inner">
+        <div class="apropos-img"></div>
+        <div class="apropos-text">
+            <h2>À propos de Jess</h2>
+            <p>
+                Passionnée par l'accueil et la nature, Jess a ouvert Les Cocons de Jess
+                pour partager un lieu de calme et de ressourcement au cœur de la campagne.
+                Chaque chambre a été pensée avec soin pour offrir confort et authenticité
+                à nos hôtes de passage.
+            </p>
+        </div>
+    </div>
+</section>
+<section class="contact" id="contact">
+    <div class="container">
+        <h2>Nous trouver</h2>
+        <div class="contact-inner">
+
+            <div class="contact-map"></div>
+
+            <div class="contact-form">
+                <h3>Contact</h3>
+                <form>
+                    <label for="nom">Nom</label>
+                    <input type="text" id="nom" name="nom">
+
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email">
+
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="4"></textarea>
+
+                    <button type="submit" class="btn btn-primary">Envoyer</button>
+                </form>
+            </div>
+
+        </div>
+    </div>
+</section>
+
 {% endblock %}

@@ -1,0 +1,27 @@
+.hero {
+  min-height: 480px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background: linear-gradient(135deg, var(--caramel) 0%, var(--caramel-dark) 100%);
+  padding: 60px 24px;
+}
+
+.hero-content h1 {
+  color: var(--white);
+  font-size: 2.75rem;
+  margin-bottom: 12px;
+}
+
+.hero-content p {
+  color: var(--cream);
+  font-size: 1.15rem;
+  margin-bottom: 28px;
+}
+
+@media (max-width: 768px) {
+  .hero-content h1 {
+    font-size: 1.9rem;
+  }
+}

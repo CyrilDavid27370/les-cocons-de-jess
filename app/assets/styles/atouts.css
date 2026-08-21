@@ -1,0 +1,41 @@
+.atouts {
+  padding: 56px 0 72px;
+}
+
+.atouts h2 {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 40px;
+}
+
+.atouts-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  text-align: center;
+}
+
+.atout-icon {
+  width: 48px;
+  height: 48px;
+  margin: 0 auto 12px;
+  border-radius: 50%;
+  background-color: var(--caramel);
+  color: var(--white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-family: var(--font-heading);
+}
+
+.atout p {
+  font-size: 0.95rem;
+  color: var(--brown);
+}
+
+@media (max-width: 700px) {
+  .atouts-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

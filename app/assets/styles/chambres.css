@@ -1,0 +1,54 @@
+.chambres {
+  padding: 72px 0;
+}
+
+.chambres h2 {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 40px;
+}
+
+.chambres-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+
+.chambre-card {
+  background-color: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.chambre-img {
+  height: 200px;
+  background: linear-gradient(135deg, #E8D4B8 0%, #C8A876 100%);
+}
+
+.chambre-info {
+  padding: 20px;
+}
+
+.chambre-info h3 {
+  font-size: 1.15rem;
+  margin-bottom: 8px;
+}
+
+.chambre-price {
+  color: var(--caramel-dark);
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+@media (max-width: 900px) {
+  .chambres-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .chambres-grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,37 @@
+.apropos {
+  padding: 72px 0;
+  background-color: var(--card);
+}
+
+.apropos-inner {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr;
+  gap: 48px;
+  align-items: center;
+}
+
+.apropos-img {
+  height: 320px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #E8D4B8 0%, #C8A876 100%);
+}
+
+.apropos-text h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.apropos-text p {
+  color: var(--brown);
+  font-size: 1.05rem;
+}
+
+@media (max-width: 800px) {
+  .apropos-inner {
+    grid-template-columns: 1fr;
+  }
+
+  .apropos-img {
+    height: 240px;
+  }
+}
