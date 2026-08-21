@@ -18,7 +18,7 @@
 .contact-map {
   height: 320px;
   border-radius: 12px;
-  background: linear-gradient(135deg, #E8D4B8 0%, #C8A876 100%);
+  overflow: hidden;
 }
 
 .contact-form h3 {
