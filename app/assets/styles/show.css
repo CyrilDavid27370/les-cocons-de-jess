@@ -1,0 +1,87 @@
+.chambre-detail {
+  padding: 48px 0 72px;
+}
+
+.chambre-detail-layout {
+  display: grid;
+  grid-template-columns: 1fr 340px;
+  gap: 48px;
+  align-items: start;
+}
+
+.chambre-detail-gallery img {
+  width: 100%;
+  height: 380px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 24px;
+}
+
+.chambre-detail-main h1 {
+  font-size: 2rem;
+  margin-bottom: 8px;
+}
+
+.chambre-detail-meta {
+  color: var(--brown);
+  margin-bottom: 20px;
+}
+
+.chambre-detail-description {
+  color: var(--brown);
+  line-height: 1.8;
+}
+
+.chambre-detail-widget {
+  background-color: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 24px;
+  position: sticky;
+  top: 90px;
+}
+
+.chambre-detail-widget h2 {
+  font-size: 1.15rem;
+  margin-bottom: 16px;
+}
+
+.chambre-detail-widget label {
+  display: block;
+  font-size: 0.9rem;
+  color: var(--brown);
+  margin-bottom: 6px;
+  margin-top: 12px;
+}
+
+.chambre-detail-widget input {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  font-family: var(--font-body);
+}
+
+.chambre-detail-total {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 20px 0;
+  padding-top: 16px;
+  border-top: 1px solid var(--border);
+  font-size: 1.1rem;
+}
+
+.chambre-detail-widget button {
+  width: 100%;
+}
+
+@media (max-width: 900px) {
+  .chambre-detail-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .chambre-detail-widget {
+    position: static;
+  }
+}

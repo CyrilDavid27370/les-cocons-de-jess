@@ -46,6 +46,9 @@ class Chambre
     #[ORM\OneToMany(targetEntity: Blocage::class, mappedBy: 'chambre')]
     private Collection $blocages;
 
+    #[ORM\Column(length: 255)]
+    private ?string $photo = null;
+
     public function __construct()
     {
         $this->reservations = new ArrayCollection();
@@ -185,6 +188,18 @@ class Chambre
                 $blocage->setChambre(null);
             }
         }
+
+        return $this;
+    }
+
+    public function getPhoto(): ?string
+    {
+        return $this->photo;
+    }
+
+    public function setPhoto(string $photo): static
+    {
+        $this->photo = $photo;
 
         return $this;
     }

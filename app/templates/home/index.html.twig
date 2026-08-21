@@ -15,40 +15,18 @@
     <div class="container">
         <h2>Nos chambres</h2>
         <div class="chambres-grid">
-
-            <article class="chambre-card">
-                <div class="chambre-img">
-                    <img src="{{ asset('img/chambres/chambre_suite_verger.png.png') }}" alt="La Suite du Verger">
-                </div>
-                <div class="chambre-info">
-                    <h3>La Suite du Verger</h3>
-                    <p class="chambre-price">95 € / nuit</p>
-                    <a href="#" class="btn btn-outline">Détails</a>
-                </div>
-            </article>
-
-            <article class="chambre-card">
-                <div class="chambre-img">
-                    <img src="{{ asset('img/chambres/chambre_cocon_bois.jpg.jpg') }}" alt="Le Cocon des Bois">
-                </div>
-                <div class="chambre-info">
-                    <h3>Le Cocon des Bois</h3>
-                    <p class="chambre-price">85 € / nuit</p>
-                    <a href="#" class="btn btn-outline">Détails</a>
-                </div>
-            </article>
-
-            <article class="chambre-card">
-                <div class="chambre-img">
-                    <img src="{{ asset('img/chambres/chambre_jardin.jpg.jpg') }}" alt="La Chambre du Jardin">
-                </div>
-                <div class="chambre-info">
-                    <h3>La Chambre du Jardin</h3>
-                    <p class="chambre-price">80 € / nuit</p>
-                    <a href="#" class="btn btn-outline">Détails</a>
-                </div>
-            </article>
-
+            {% for chambre in chambres %}
+                <article class="chambre-card">
+                    <div class="chambre-img">
+                        <img src="{{ asset('img/chambres/' ~ chambre.photo) }}" alt="{{ chambre.nom }}">
+                    </div>
+                    <div class="chambre-info">
+                        <h3>{{ chambre.nom }}</h3>
+                        <p class="chambre-price">{{ chambre.prixNuit }} € / nuit</p>
+                        <a href="{{ path('app_chambre_show', {id: chambre.id}) }}" class="btn btn-outline">Détails</a>
+                    </div>
+                </article>
+            {% endfor %}
         </div>
     </div>
 </section>

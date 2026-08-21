@@ -1,0 +1,43 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}{{ chambre.nom }} - Les Cocons de Jess{% endblock %}
+
+{% block body %}
+
+<section class="chambre-detail">
+    <div class="container chambre-detail-layout">
+
+        <div class="chambre-detail-main">
+            <div class="chambre-detail-gallery">
+                <img src="{{ asset('img/chambres/' ~ chambre.photo) }}" alt="{{ chambre.nom }}">
+            </div>
+
+            <h1>{{ chambre.nom }}</h1>
+            <p class="chambre-detail-meta">
+                {{ chambre.capacite }} pers. &middot; {{ chambre.superficie }} m² &middot; {{ chambre.prixNuit }} € / nuit
+            </p>
+            <p class="chambre-detail-description">{{ chambre.description }}</p>
+        </div>
+
+        <aside class="chambre-detail-widget">
+            <h2>Réserver cette chambre</h2>
+            <form>
+                <label for="arrivee">Date d'arrivée</label>
+                <input type="date" id="arrivee" name="arrivee">
+
+                <label for="depart">Date de départ</label>
+                <input type="date" id="depart" name="depart">
+
+                <div class="chambre-detail-total">
+                    <span>Total</span>
+                    <strong>{{ chambre.prixNuit }} €</strong>
+                </div>
+
+                <button type="submit" class="btn btn-primary">Réserver et payer</button>
+            </form>
+        </aside>
+
+    </div>
+</section>
+
+{% endblock %}
